@@ -1,0 +1,27 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.ipch
+*.obj
+*.pch
+*.pdb
+*.exe
+*.dll
+*.ilk
+*.idb
+*.log
+*.tlog
+*.lastbuildstate
+*.iobj
+*.ipdb
+Debug/
+Release/
+x64/
+x86/
+
+# Other
+*.log
+*.tmp
